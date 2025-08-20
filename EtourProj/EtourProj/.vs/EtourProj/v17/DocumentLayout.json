@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\costmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\costmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\icostmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\icostmasterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\departureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\departureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\security\\jwtauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\security\\jwtauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\idepartureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\idepartureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\dto\\noofdaysdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\dto\\noofdaysdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\dto\\departuredatesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\dto\\departuredatesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\controllers\\passengercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\controllers\\passengercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\security\\jwtutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\security\\jwtutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\passengerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\passengerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\ipassengerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\ipassengerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\dto\\passengerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\dto\\passengerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\models\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\models\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\models\\bookingheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\models\\bookingheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\models\\paxtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\models\\paxtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\itineraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\itineraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\iitineraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\iitineraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\models\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\models\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\repository\\etourdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\repository\\etourdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\migrations\\20250812004452_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\migrations\\20250812004452_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\ipackageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\ipackageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|c:\\users\\dell\\desktop\\etourproj\\etourproj\\etourproj\\models\\categorymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D07C2EF0-D9FA-4D8B-B540-9ADD33683846}|EtourProj\\EtourProj.csproj|solutionrelative:etourproj\\models\\categorymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\CustomerService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\CustomerService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\CustomerService.cs",
+              "ViewState": "AgIAACEAAACAZmZmZmYwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T06:57:03.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CostMasterService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\CostMasterService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\CostMasterService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\CostMasterService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\CostMasterService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:31:47.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICostMasterService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\ICostMasterService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\ICostMasterService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\ICostMasterService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\ICostMasterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:30:35.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartureService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\DepartureService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\DepartureService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\DepartureService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\DepartureService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:25:15.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDepartureService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IDepartureService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\IDepartureService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IDepartureService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\IDepartureService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:22:33.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\Customer.cs",
+              "RelativeToolTip": "EtourProj\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:11:05.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NoOfDaysDTO.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\DTO\\NoOfDaysDTO.cs",
+              "RelativeDocumentMoniker": "EtourProj\\DTO\\NoOfDaysDTO.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\DTO\\NoOfDaysDTO.cs",
+              "RelativeToolTip": "EtourProj\\DTO\\NoOfDaysDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:21:11.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepartureDatesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\DTO\\DepartureDatesDTO.cs",
+              "RelativeDocumentMoniker": "EtourProj\\DTO\\DepartureDatesDTO.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\DTO\\DepartureDatesDTO.cs",
+              "RelativeToolTip": "EtourProj\\DTO\\DepartureDatesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:20:38.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JwtUtil.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Security\\JwtUtil.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Security\\JwtUtil.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Security\\JwtUtil.cs",
+              "RelativeToolTip": "EtourProj\\Security\\JwtUtil.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:08:17.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtAuthMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Security\\JwtAuthMiddleware.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Security\\JwtAuthMiddleware.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Security\\JwtAuthMiddleware.cs",
+              "RelativeToolTip": "EtourProj\\Security\\JwtAuthMiddleware.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:08:05.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\Passenger.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Models\\Passenger.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\Passenger.cs",
+              "RelativeToolTip": "EtourProj\\Models\\Passenger.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:56:09.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PassengerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\PassengerController.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Controllers\\PassengerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\PassengerController.cs",
+              "RelativeToolTip": "EtourProj\\Controllers\\PassengerController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:49:52.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PassengerDTO.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\DTO\\PassengerDTO.cs",
+              "RelativeDocumentMoniker": "EtourProj\\DTO\\PassengerDTO.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\DTO\\PassengerDTO.cs",
+              "RelativeToolTip": "EtourProj\\DTO\\PassengerDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:52:10.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Program.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Program.cs",
+              "RelativeToolTip": "EtourProj\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T06:28:10.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookingHeader.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\BookingHeader.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Models\\BookingHeader.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\BookingHeader.cs",
+              "RelativeToolTip": "EtourProj\\Models\\BookingHeader.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwCIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:58:50.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPassengerService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IPassengerService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\IPassengerService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IPassengerService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\IPassengerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:50:50.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PassengerService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\PassengerService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\PassengerService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\PassengerService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\PassengerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:51:41.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PaxType.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\PaxType.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Models\\PaxType.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\PaxType.cs",
+              "RelativeToolTip": "EtourProj\\Models\\PaxType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:53:54.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EtourProj\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAqwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:42:24.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ItineraryService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\ItineraryService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\ItineraryService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\ItineraryService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\ItineraryService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:47:19.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IItineraryService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IItineraryService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\IItineraryService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IItineraryService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\IItineraryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:46:51.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "EtourProj\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:42:16.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "EtourProj\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA+wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:33:50.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Authentication.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\Authentication.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Models\\Authentication.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\Authentication.cs",
+              "RelativeToolTip": "EtourProj\\Models\\Authentication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T03:33:49.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\appsettings.json",
+              "RelativeDocumentMoniker": "EtourProj\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\appsettings.json",
+              "RelativeToolTip": "EtourProj\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-11T23:54:25.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EtourDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Repository\\EtourDbContext.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Repository\\EtourDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Repository\\EtourDbContext.cs",
+              "RelativeToolTip": "EtourProj\\Repository\\EtourDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:57:21.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250812004452_init.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Migrations\\20250812004452_init.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Migrations\\20250812004452_init.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Migrations\\20250812004452_init.cs",
+              "RelativeToolTip": "EtourProj\\Migrations\\20250812004452_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T00:44:52.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IPackageService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IPackageService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\IPackageService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\IPackageService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\IPackageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:55:58.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\CategoryService.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Service\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Service\\CategoryService.cs",
+              "RelativeToolTip": "EtourProj\\Service\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:55:30.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CategoryMaster.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\CategoryMaster.cs",
+              "RelativeDocumentMoniker": "EtourProj\\Models\\CategoryMaster.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\EtourProj\\EtourProj\\EtourProj\\Models\\CategoryMaster.cs",
+              "RelativeToolTip": "EtourProj\\Models\\CategoryMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T23:48:48.724Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
